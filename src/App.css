@@ -1,0 +1,113 @@
+/* App.css */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f3f4f6;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.editor-pane {
+  width: 400px;
+  background-color: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+  z-index: 10;
+}
+
+.editor-header {
+  margin-bottom: 20px;
+}
+
+.editor-header h1 {
+  font-size: 20px;
+  margin: 0 0 5px 0;
+  color: #111827;
+}
+
+.editor-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.json-input {
+  flex: 1;
+  width: 100%;
+  resize: none;
+  padding: 15px;
+  font-family: monospace;
+  font-size: 13px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background-color: #f9fafb;
+}
+
+.json-input:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+}
+
+.error-message {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #fee2e2;
+  border-radius: 4px;
+}
+
+.action-buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: white;
+  flex: 1;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.preview-pane {
+  flex: 1;
+  background-color: #e5e7eb;
+  padding: 40px;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.preview-wrapper {
+  transform: scale(1);
+  transform-origin: top center;
+  /* Optionally scale it down if it's too big for smaller screens */
+}

@@ -1,0 +1,204 @@
+/* ResumePreview.css */
+.resume-preview {
+  background-color: white;
+  width: 210mm; /* A4 width */
+  min-height: 297mm; /* A4 height */
+  margin: 0 auto;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 12mm 15mm;
+  font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #333333;
+  box-sizing: border-box;
+  font-size: 11pt;
+  line-height: 1.4;
+}
+
+@media print {
+  .resume-preview {
+    box-shadow: none;
+    margin: 0;
+    padding: 12mm 15mm;
+    width: 210mm;
+    height: auto;
+    page-break-after: always;
+  }
+}
+
+/* Header */
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.resume-name {
+  font-size: 32pt;
+  font-weight: 700;
+  color: #2563eb; /* Blue color */
+  margin: 0;
+  line-height: 1.1;
+}
+
+.resume-contact {
+  text-align: left;
+  font-size: 10pt;
+  color: #555;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact-item svg {
+  width: 14px;
+  height: 14px;
+  color: #888;
+}
+
+/* Main Layout */
+.resume-body {
+  display: flex;
+  gap: 25px;
+}
+
+.resume-main-col {
+  flex: 1;
+  /* About 65% width */
+}
+
+.resume-side-col {
+  width: 32%;
+  flex-shrink: 0;
+}
+
+/* Section Headings */
+.section-title {
+  font-size: 14pt;
+  font-weight: 600;
+  color: #2563eb;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* Experience */
+.experience-item {
+  margin-bottom: 20px;
+}
+
+.exp-header {
+  margin-bottom: 8px;
+}
+
+.exp-company {
+  font-size: 12pt;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.exp-title {
+  font-size: 11pt;
+  color: #555;
+  font-style: italic;
+}
+
+.exp-meta {
+  font-size: 9.5pt;
+  color: #666;
+  margin-top: 2px;
+}
+
+.exp-responsibilities {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.exp-responsibilities li {
+  margin-bottom: 6px;
+}
+
+.exp-responsibilities li ul {
+  margin-top: 4px;
+  padding-left: 18px;
+}
+
+.exp-link {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* Side Column Styles */
+.side-section {
+  margin-bottom: 25px;
+}
+
+.side-link {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.skill-category {
+  margin-bottom: 10px;
+}
+
+.skill-items {
+  margin: 0;
+  padding-left: 15px;
+}
+
+.skill-items li {
+  margin-bottom: 4px;
+}
+
+.edu-item {
+  margin-bottom: 15px;
+}
+
+.edu-inst {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.edu-deg {
+  font-style: italic;
+  font-size: 10pt;
+}
+
+.edu-meta {
+  font-size: 9.5pt;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.edu-coursework-label {
+  font-size: 10pt;
+  margin-bottom: 4px;
+}
+
+.edu-coursework {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  font-size: 10pt;
+}
+
+.research-item {
+  margin-bottom: 12px;
+}
+
+.research-cat {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.research-desc {
+  font-size: 10pt;
+}
